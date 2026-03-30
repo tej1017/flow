@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Crimson Pro', serif;
+}
+
+/* Custom Scrollbar - Minimal */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f3f4f6;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e5e7eb;
+}
+
+/* Selection */
+::selection {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Utility Classes */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Markdown Styling */
+.markdown-body h1 { @apply text-2xl font-bold mb-4 mt-6; }
+.markdown-body h2 { @apply text-xl font-bold mb-3 mt-5; }
+.markdown-body h3 { @apply text-lg font-bold mb-2 mt-4; }
+.markdown-body p { @apply mb-4 leading-relaxed; }
+.markdown-body ul { @apply list-disc pl-6 mb-4; }
+.markdown-body ol { @apply list-decimal pl-6 mb-4; }
+.markdown-body li { @apply mb-1; }
+.markdown-body strong { @apply font-bold text-black; }
+.markdown-body code { @apply bg-gray-100 px-1.5 py-0.5 rounded font-mono text-xs; }
+.markdown-body pre { @apply bg-gray-900 text-gray-100 p-4 rounded-none overflow-x-auto mb-4 font-mono text-xs; }
+.markdown-body blockquote { @apply border-l-4 border-gray-200 pl-4 italic text-gray-500 mb-4; }
+.markdown-body table { @apply w-full border-collapse mb-4 text-xs; }
+.markdown-body th { @apply border border-gray-200 bg-gray-50 p-2 text-left font-bold uppercase tracking-widest; }
+.markdown-body td { @apply border border-gray-200 p-2; }

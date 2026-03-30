@@ -1,0 +1,5 @@
+{
+  "name": "FlowGuard AI",
+  "description": "An AI-driven, cloud-ready task management system designed to predict developer risk and automatically reassign tasks to maintain team stability using behavior-aware predictive analytics.",
+  "requestFramePermissions": []
+}
